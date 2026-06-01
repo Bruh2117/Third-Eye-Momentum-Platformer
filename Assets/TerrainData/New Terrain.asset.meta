@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+<<<<<<< HEAD
+guid: 2eab55c42ff657f4db0c4c020e314ecb
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 15600000
+=======
+<<<<<<<< HEAD:Third-Eye/Assets/s.controller.meta
+guid: e310035d43d18d442b305d907fb7115b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+========
+guid: c5858d4ab809a2244b89149b39f6f68b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 15600000
+>>>>>>>> 0ab4baaf5c7535d6753e09c46ea716c0b8cbec29:Third-Eye/Assets/New Terrain.asset.meta
+>>>>>>> 0ab4baaf5c7535d6753e09c46ea716c0b8cbec29
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+<<<<<<<< HEAD:Third-Eye/Assets/move.anim.meta
+guid: dfe5e99123f9ec146b6e60eccc15936f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+========
+guid: 1c6a7e2453e30d14eafe979156a8e1c3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+>>>>>>>> 0ab4baaf5c7535d6753e09c46ea716c0b8cbec29:Third-Eye/Assets/Ground 1.controller.meta
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

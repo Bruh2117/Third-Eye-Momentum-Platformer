@@ -1,0 +1,3 @@
+rep "Third-Eye@QuarterLuna@cloud"
+  path "/"
+    smartbranch "/main"
